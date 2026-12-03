@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard · Smart Waste Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><b>♻️ Smart Waste</b><a href="index.html">Home</a><a href="problem.html">Problem</a><a href="modules.html">Modules</a><a href="architecture.html">Architecture</a><a href="dashboard.html" class="act">Dashboard</a><a href="business.html">Business</a><a href="responsible.html">Responsible research</a></nav></header><main><section id="dashboard">
+<div class="k">Interactive dashboard</div><h2>Service, impact and value in one view</h2>
+<div class="warn">Sample data only. Every number here is simulated for demonstration and is not a real municipal statistic.</div>
+<div class="ctl">
+<label>Ward<select id="ward"><option value="All">All wards</option><option value="A">Ward A</option><option value="B">Ward B</option><option value="C">Ward C</option><option value="D">Ward D</option></select></label>
+<label>Period<select id="period"><option value="all">Full year</option><option value="mon">Monsoon (Jun to Sep)</option><option value="non">Non-monsoon</option></select></label>
+</div>
+<div class="kpis" id="kpis"></div>
+<div class="charts">
+<div class="card"><h3>Reliability Score by ward</h3><div id="c1"></div></div>
+<div class="card"><h3>Missed pickups (%) by month</h3><div id="c2"></div></div>
+<div class="card"><h3>Complaints by category</h3><div id="c3"></div></div>
+<div class="card"><h3>Garbage burden vs cases per 1,000</h3><div id="c4"></div></div>
+<div class="card"><h3>Recyclable share and value</h3><div id="c5"></div></div>
+</div>
+<div class="next"><a class="btn o" href="architecture.html">← Architecture</a><a class="btn" href="business.html">Business →</a></div></section></main>
+<footer>Smart Waste Management &amp; Circular Economy · MCA project · Demonstrated on simulated data</footer>
+<script src="app.js"></script>
+</body>
+</html>
