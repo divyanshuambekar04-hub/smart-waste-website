@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partners and Market | Smart Waste Management & Circular Economy</title>
+<meta name="description" content="Indian companies that recycle waste into products, and how the Smart Waste platform could supply them.">
+<style>
+  :root {
+    --bg: #f5f6f2;
+    --surface: #ffffff;
+    --ink: #1c2a26;
+    --muted: #5b6b65;
+    --line: #d9dfd9;
+    --brand: #17624f;
+    --brand-soft: #e2efe9;
+    --accent: #c98a0b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121a17;
+      --surface: #1a2420;
+      --ink: #e8efeb;
+      --muted: #9fb0a9;
+      --line: #2c3a35;
+      --brand: #4fc3a1;
+      --brand-soft: #1f3a31;
+      --accent: #e3a93a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; }
+  a { color: var(--brand); }
+  nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; padding: 14px 24px; background: var(--surface); border-bottom: 1px solid var(--line); }
+  nav strong { margin-right: 12px; }
+  nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; padding: 4px 0; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--brand); border-bottom: 2px solid var(--brand); }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.45rem; margin: 52px 0 6px; }
+  .lead { max-width: 62ch; color: var(--muted); font-size: 1.08rem; margin: 0; }
+  .sub { color: var(--muted); max-width: 66ch; margin: 0 0 18px; }
+  .note { border-left: 4px solid var(--accent); background: var(--surface); padding: 12px 16px; margin: 24px 0 0; max-width: 72ch; font-size: 0.95rem; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 28px; }
+  .stat { background: var(--brand-soft); border: 1px solid var(--brand); border-radius: 10px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 1.5rem; }
+  .stat span { font-size: 0.9rem; color: var(--muted); }
+
+  .flow { display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; }
+  .step { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 0.93rem; }
+  .step b { display: block; margin-bottom: 2px; color: var(--brand); }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .filters button { font: inherit; font-size: 0.9rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+  .filters button:hover { border-color: var(--brand); }
+  .filters button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .filters button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 0.95rem; }
+  th { background: var(--brand-soft); font-weight: 600; white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr[hidden] { display: none; }
+  .tag { display: inline-block; font-size: 0.8rem; padding: 2px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); white-space: nowrap; }
+
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; max-width: 76ch; }
+  .panel ol, .panel ul { margin: 0; padding-left: 20px; }
+  .panel li { margin-bottom: 6px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 24px; border-top: 1px solid var(--line); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>♻️ Smart Waste</strong>
+  <a href="index.html">Home</a>
+  <a href="problem.html">Problem</a>
+  <a href="modules.html">Modules</a>
+  <a href="architecture.html">Architecture</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="business.html">Business</a>
+  <a href="partners.html" aria-current="page">Partners</a>
+  <a href="responsible.html">Responsible research</a>
+</nav>
+
+<main>
+  <h1>Partners and market</h1>
+  <p class="lead">Who turns waste into products in India, and how our sorted waste could reach them. Each company below could be a buyer or a partner for one of the revenue streams on the Business page.</p>
+
+  <p class="note"><strong>Check before you cite.</strong> The company details come from public news articles, company presentations and market listings (see References). These companies are examples of the market. We have no agreement with any of them, and you should confirm current details on each company’s official website.</p>
+
+  <div class="stats">
+    <div class="stat"><b>~930</b><span>active circular economy companies in India (early 2026)</span></div>
+    <div class="stat"><b>221</b><span>of them have secured funding</span></div>
+    <div class="stat"><b>$218 billion</b><span>projected size of India’s circular economy by 2030</span></div>
+  </div>
+
+  <h2>How our waste reaches a product</h2>
+  <p class="sub">The platform sits between the people who throw waste away and the companies that need clean, sorted material.</p>
+  <div class="flow">
+    <div class="step"><b>Collect</b>Door-to-door pickup from societies, shops and offices.</div>
+    <div class="step"><b>Sort</b>Separate plastic, paper, metal, e-waste and organic waste.</div>
+    <div class="step"><b>Sell</b>Deliver sorted material to a recycler or processor.</div>
+    <div class="step"><b>Make</b>The partner turns it into new products, fuel or compost.</div>
+    <div class="step"><b>Report</b>The dashboard records tonnes diverted for credits and reports.</div>
+  </div>
+
+  <h2>Companies in the market</h2>
+  <p class="sub">Choose a waste type to see who could buy it.</p>
+
+  <div class="filters" role="group" aria-label="Filter companies by waste type">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="plastic" aria-pressed="false">Plastic</button>
+    <button type="button" data-f="ewaste" aria-pressed="false">E-waste and metals</button>
+    <button type="button" data-f="rubber" aria-pressed="false">Tyres and rubber</button>
+    <button type="button" data-f="organic" aria-pressed="false">Organic waste</button>
+    <button type="button" data-f="platform" aria-pressed="false">Credits and data</button>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Company</th><th>Waste type</th><th>What they do</th><th>What we could supply</th></tr>
+      </thead>
+      <tbody id="rows">
+        <tr data-t="plastic"><td>Banyan Nation</td><td><span class="tag">Plastic</span></td><td>Vertically integrated plastic recycler that helps brands use recycled plastic instead of virgin plastic. Reported products include planters, interlock pavers and plastic film rolls.</td><td>Clean, sorted plastic by polymer type.</td></tr>
+        <tr data-t="plastic"><td>Lucro Plastecycle</td><td><span class="tag">Plastic</span></td><td>Mumbai-based firm that segregates informally collected plastic, recycles it and supplies products to the auto and FMCG industries.</td><td>Sorted plastic scrap.</td></tr>
+        <tr data-t="plastic"><td>EcoEx</td><td><span class="tag">Plastic</span></td><td>Plastic waste management company working on recycling at scale.</td><td>Collected plastic waste.</td></tr>
+        <tr data-t="ewaste"><td>Attero Recycling</td><td><span class="tag">E-waste</span></td><td>Operates an end-to-end e-waste recycling and metal extraction facility.</td><td>Dismantled or bulk e-waste.</td></tr>
+        <tr data-t="ewaste"><td>Eco Recycling (Ecoreco)</td><td><span class="tag">E-waste</span></td><td>Listed e-waste recycler.</td><td>E-waste from offices and households.</td></tr>
+        <tr data-t="ewaste"><td>Namo eWaste</td><td><span class="tag">E-waste</span></td><td>Listed specialist in e-waste collection, dismantling and recycling.</td><td>E-waste collection partnership.</td></tr>
+        <tr data-t="ewaste"><td>Gravita</td><td><span class="tag">Metals</span></td><td>Integrated recycler known for lead from battery scrap, expanding into aluminium and plastic. Supplies lead alloys and other recycled metal products.</td><td>Battery scrap and metal scrap.</td></tr>
+        <tr data-t="ewaste"><td>Baheti Recycling</td><td><span class="tag">Metals</span></td><td>Processes aluminium scrap into alloy ingots for automotive and industrial customers.</td><td>Sorted aluminium scrap.</td></tr>
+        <tr data-t="rubber"><td>Lead Reclaim &amp; Rubber Products</td><td><span class="tag">Rubber</span></td><td>Turns waste tyres and scrap rubber into reclaimed rubber and other products.</td><td>Waste tyres and rubber scrap.</td></tr>
+        <tr data-t="organic"><td>Organic Recycling Systems</td><td><span class="tag">Organic</span></td><td>Navi Mumbai company that converts agricultural waste and the organic part of municipal waste into compressed biogas and value-added products.</td><td>Segregated wet and organic waste.</td></tr>
+        <tr data-t="platform"><td>Recykal</td><td><span class="tag">Platform</span></td><td>Digital platform where companies can buy verified recycling credits, track waste obligations and access traceability data.</td><td>Verified tonnage data for credits and reports.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Why this matters for our model</h2>
+  <div class="panel">
+    <ul>
+      <li><strong>Buyers exist.</strong> Recyclers need clean, sorted material, and better sorting raises its value.</li>
+      <li><strong>Regulation helps.</strong> Under Extended Producer Responsibility (EPR), companies that make or sell plastic products must take care of the waste they create. This creates demand for verified recycling.</li>
+      <li><strong>Data has value.</strong> Our dashboard can supply the traceable tonnage numbers that credit and reporting platforms look for.</li>
+    </ul>
+  </div>
+
+  <h2>Next steps for a real launch</h2>
+  <div class="panel">
+    <ol>
+      <li>Contact two or three local scrap dealers and recyclers near Pune or Nashik for current buying rates.</li>
+      <li>Replace the sample prices on the Business page with those rates.</li>
+      <li>Check the local municipal rules and EPR requirements for each waste type.</li>
+      <li>Run a small pilot with one housing society before scaling.</li>
+    </ol>
+  </div>
+
+  <h2>References</h2>
+  <div class="panel">
+    <ul>
+      <li>YourStory (Feb 2026). <a href="https://yourstory.com/socialstory/2026/02/social-enterprises-turning-indias-waste-crisis-livelihoods">How these social enterprises are turning India’s waste crisis into livelihoods</a></li>
+      <li>Business Standard / PNN (May 2026). <a href="https://www.business-standard.com/content/press-releases-ani/india-s-waste-problem-was-always-an-energy-opportunity-organic-recycling-systems-saw-it-first-126050100607_1.html">Organic Recycling Systems</a></li>
+      <li>Lead Reclaim &amp; Rubber Products, H1 FY26 earnings presentation (NSE). <a href="https://nsearchives.nseindia.com/corporate/LEAD_27112025184336_Intimation.pdf">NSE filing</a></li>
+      <li>Outlook Business (2026). <a href="https://www.outlookbusiness.com/planet/circularity/india-recycled-plastic-startups-circular-economy">How India’s recycled plastic startups are powering a circular economy</a></li>
+      <li>Entrepreneur India. <a href="https://india.entrepreneur.com/news-and-trends/from-waste-to-wonder-these-startups-are-giving-plastic-a/477482">From Waste to Wonder: startups giving plastic a second chance</a></li>
+      <li>World Economic Forum. <a href="https://weforum.org/organizations/banyan-nation">Banyan Nation profile</a></li>
+      <li>Analytics India Magazine (Oct 2026). <a href="https://analyticsindiamag.com/ai-startups/the-startup-turning-indias-trash-into-data-gold">The startup turning India’s trash into data gold (Recykal)</a></li>
+      <li>5paisa (Dec 2025). <a href="https://www.5paisa.com/blog/best-recycling-stocks-in-india">Best recycling stocks in India</a></li>
+      <li>Organiser (May 2026). <a href="https://organiser.org/2026/05/11/352914/bharat/viksit-bharat-and-the-waste-economy-why-indias-garbage-is-becoming-a-national-asset/amp/">Viksit Bharat and the waste economy</a></li>
+      <li>Press Information Bureau (2025). <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202564562201.pdf">Plastic waste management and EPR</a></li>
+    </ul>
+  </div>
+</main>
+
+<footer>Smart Waste Management &amp; Circular Economy · MCA project · Demonstrated on simulated data</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll(".filters button");
+  var rows = document.querySelectorAll("#rows tr");
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.getAttribute("data-f");
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      rows.forEach(function (r) { r.hidden = !(f === "all" || r.getAttribute("data-t") === f); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
